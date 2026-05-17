@@ -1,0 +1,3 @@
+P103, Headphones, 75.00, 30
+P102, Smartphone, 500.00, 15
+P101, Laptop, 850.00, 9
